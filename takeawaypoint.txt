@@ -1,0 +1,24 @@
+Tag
+    React conside Tag as data 
+    it means we can store tag inside variable
+    and we can return it
+
+Component
+    it is a custom tag
+    rules
+        it is function whose first letter is capital
+        it must ruturn only one JSX element
+
+{}
+    {} is used to perform js operation  inside tag
+
+
+JSX element
+    it is html elment with Js
+
+map
+    input array, output array,  input length and output length must be same
+filter
+    input array, output array, output elment must be from input element
+reduce
+    input array,  output any   (to find sum of all element)

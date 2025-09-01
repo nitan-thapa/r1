@@ -1,0 +1,9 @@
+.card {
+  box-shadow: 5px 5px 5px grey;
+  padding: 10px;
+}
+
+.card-container {
+  display: flex;
+  gap: 20px;
+}
